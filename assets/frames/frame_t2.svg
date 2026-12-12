@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 288" width="240" height="288" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="rim_t2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer chamfered Art-Deco brass frame -->
+  <path d="M14 3 H226 L237 14 V274 L226 285 H14 L3 274 V14 Z" fill="none" stroke="url(#rim_t2)" stroke-width="2.2"/>
+  <!-- Inner hairline metallic inlay -->
+  <path d="M18 7 H222 L233 18 V270 L222 281 H18 L7 270 V18 Z" fill="none" stroke="#34d399" stroke-opacity="0.32" stroke-width="0.9"/>
+  <!-- 4 Sculpted Art-Deco Corner Brackets -->
+  <path d="M5 24 V12 L12 5 H26" fill="none" stroke="#a7f3d0" stroke-width="2.4" stroke-linecap="square"/>
+  <path d="M214 5 H228 L235 12 V24" fill="none" stroke="#a7f3d0" stroke-width="2.4" stroke-linecap="square"/>
+  <path d="M5 264 V276 L12 283 H26" fill="none" stroke="#a7f3d0" stroke-width="2.4" stroke-linecap="square"/>
+  <path d="M214 283 H228 L235 276 V264" fill="none" stroke="#a7f3d0" stroke-width="2.4" stroke-linecap="square"/>
+  <!-- Corner Rivet Diamonds -->
+  <polygon points="11,11 14,14 11,17 8,14" fill="#a7f3d0" fill-opacity="0.85"/>
+  <polygon points="229,11 232,14 229,17 226,14" fill="#a7f3d0" fill-opacity="0.85"/>
+  <polygon points="11,271 14,274 11,277 8,274" fill="#a7f3d0" fill-opacity="0.85"/>
+  <polygon points="229,271 232,274 229,277 226,274" fill="#a7f3d0" fill-opacity="0.85"/>
+  
+</svg>
